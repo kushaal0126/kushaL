@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushal | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: white;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #10182b;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #9381ff;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #9381ff;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 560px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 65px 10%;
+    gap: 40px;
+    background: linear-gradient(120deg, #10182b, #17143b);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #a596ff;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #9381ff;
+}
+
+.hero-content p {
+    color: #c2c8d8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #7561ff;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    margin-right: 10px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #998aff;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #9381ff;
+}
+
+/* PROFILE CARD */
+.profile-card {
+    width: 320px;
+    text-align: center;
+    padding: 30px;
+    background: #1c2440;
+    border: 1px solid #343b62;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px #00000050;
+}
+
+.profile-card img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #8875ff;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.profile-card h2 {
+    font-size: 27px;
+}
+
+.profile-card p {
+    color: #b8bfd4;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+/* RESUME AREA */
+.resume-section {
+    padding: 70px 8%;
+}
+
+.resume-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 40px;
+}
+
+.resume-title span {
+    color: #9381ff;
+}
+
+.resume-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr;
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+    align-items: start;
+}
+
+/* LEFT RESUME SIDEBAR */
+.resume-left {
+    background: #17243b;
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.resume-left h2 {
+    color: #a596ff;
+    font-size: 17px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.resume-left p {
+    color: #d2d9e7;
+    font-size: 14px;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.resume-block {
+    margin-bottom: 30px;
+}
+
+.skill {
+    display: inline-block;
+    background: #293a58;
+    color: #d9d0ff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin: 4px 2px;
+    font-size: 12px;
+}
+
+/* RIGHT RESUME CONTENT */
+.resume-right {
+    background: #121c32;
+    border: 1px solid #303957;
+    padding: 35px;
+    border-radius: 18px;
+}
+
+.resume-right h2 {
+    color: #a596ff;
+    font-size: 19px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #35405c;
+    letter-spacing: 1px;
+}
+
+.resume-item {
+    margin-bottom: 28px;
+}
+
+.resume-item h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+    color: white;
+}
+
+.date {
+    color: #a596ff;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.resume-item p,
+.resume-item li {
+    color: #c3c9d8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.resume-item ul {
+    padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #10182b;
+    text-align: center;
+    padding: 25px;
+    color: #9da6ba;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 800px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .profile-card {
+        align-self: center;
+        max-width: 100%;
+    }
+
+    .resume-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">KUSHAL.</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+        <h1>
+            Build Something<br>
+            <span>Amazing.</span>
+        </h1>
+
+        <p>
+            Hi, I'm Kushal, a Computer Science and Engineering
+            student specializing in Data Science.
+            Passionate about technology, programming,
+            innovation and building real-world solutions.
+        </p>
+
+        <a href="#resume" class="btn">Explore My Resume</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+
+    </div>
+
+    <div class="profile-card">
+
+        <img src="https://randomuser.me/api/portraits/men/32.jpg"
+             alt="Profile Photo">
+
+        <h2>Kushal</h2>
+
+        <p>
+            B.E. Computer Science & Engineering<br>
+            Data Science<br>
+            GCEM, Bengaluru
+        </p>
+
+    </div>
+
+</section>
+
+<!-- RESUME SECTION -->
+<section class="resume-section" id="resume">
+
+    <h1 class="resume-title">My <span>Resume</span></h1>
+
+    <div class="resume-layout">
+
+        <!-- LEFT SIDE -->
+        <aside class="resume-left">
+
+            <div class="resume-block">
+                <h2>Contact Details</h2>
+                <p>
+                    ✉ kushal@example.com<br>
+                    ☎ +91 98765 43210<br>
+                    📍 Bengaluru, Karnataka<br>
+                    🌐 github.com/yourusername<br>
+                    🔗 linkedin.com/in/yourusername
+                </p>
+            </div>
+
+            <div class="resume-block">
+                <h2>Technical Skills</h2>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Java</span>
+                <span class="skill">C</span>
+                <span class="skill">Python</span>
+                <span class="skill">SQL</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">Excel</span>
+                <span class="skill">AI Tools</span>
+            </div>
+
+            <div class="resume-block">
+                <h2>Soft Skills</h2>
+                <span class="skill">Leadership</span>
+                <span class="skill">Teamwork</span>
+                <span class="skill">Communication</span>
+                <span class="skill">Problem Solving</span>
+                <span class="skill">Creativity</span>
+                <span class="skill">Time Management</span>
+            </div>
+
+            <div class="resume-block">
+                <h2>Languages</h2>
+                <p>
+                    English<br>
+                    Kannada<br>
+                    Hindi
+                </p>
+            </div>
+
+            <div class="resume-block">
+                <h2>Interests</h2>
+                <p>
+                    Artificial Intelligence<br>
+                    Cloud Computing<br>
+                    Web Development<br>
+                    Data Analytics<br>
+                    Software Development
+                </p>
+            </div>
+
+        </aside>
+
+        <!-- RIGHT SIDE -->
+        <main class="resume-right">
+
+            <h2>Professional Summary</h2>
+
+            <div class="resume-item">
+                <p>
+                    Motivated Computer Science and Engineering student
+                    specializing in Data Science, interested in software
+                    development, emerging technologies and problem-solving.
+                    Enthusiastic about learning new technologies and
+                    creating innovative digital solutions.
+                </p>
+            </div>
+
+            <h2>Education</h2>
+
+            <div class="resume-item">
+                <h3>B.E. Computer Science & Engineering</h3>
+                <div class="date">2025 – 2029</div>
+                <p>
+                    Gopalan College of Engineering and Management (GCEM)<br>
+                    Specialization: Data Science<br>
+                    Bengaluru, Karnataka
+                </p>
+            </div>
+
+            <h2>Leadership Experience</h2>
+
+            <div class="resume-item">
+                <h3>President – TECHEON Technical Club</h3>
+                <div class="date">GCEM | 2026</div>
+                <ul>
+                    <li>Leading technical club activities.</li>
+                    <li>Organizing workshops and technical competitions.</li>
+                    <li>Coordinating student teams and events.</li>
+                    <li>Promoting innovation and technical learning.</li>
+                </ul>
+            </div>
+
+            <h2>Projects & Activities</h2>
+
+            <div class="resume-item">
+                <h3>Library Management System</h3>
+                <p>
+                    Developed a C-based application for book management,
+                    searching, issuing and returning books.
+                </p>
+            </div>
+
+            <div class="resume-item">
+                <h3>E-Commerce Application</h3>
+                <p>
+                    Exploring backend development, APIs, databases
+                    and application architecture.
+                </p>
+            </div>
+
+            <div class="resume-item">
+                <h3>Technical Event Management</h3>
+                <p>
+                    Involved in planning and organizing Tech Hunt,
+                    Debugging Battle, Code Relay and Cloud Design.
+                </p>
+            </div>
+
+            <h2>Certifications & Learning</h2>
+
+            <div class="resume-item">
+                <ul>
+                    <li>Programming Fundamentals</li>
+                    <li>Web Development Fundamentals</li>
+                    <li>Introduction to Artificial Intelligence</li>
+                    <li>Cloud Computing Fundamentals</li>
+                    <li>Excel for Data Analysis</li>
+                </ul>
+                <p>Replace these with completed courses and verified certificates.</p>
+            </div>
+
+            <h2>Career Objective</h2>
+
+            <div class="resume-item">
+                <p>
+                    To enhance my technical knowledge, gain practical
+                    experience and contribute to innovative projects
+                    while growing as a software professional.
+                </p>
+            </div>
+
+        </main>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="resume-section" id="contact">
+
+    <h1 class="resume-title">Let's <span>Connect</span></h1>
+
+    <p style="text-align:center;color:#c3c9d8;margin-bottom:25px;">
+        Interested in technology, innovation and collaboration?
+        Feel free to connect.
+    </p>
+
+    <div style="text-align:center;">
+        <a href="mailto:your-email@example.com" class="btn">
+            Send Me an Email
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Kushal | Personal Portfolio & Resume
+</footer>
+
+</body>
+</html>
+
